@@ -1025,7 +1025,7 @@ add address=103.78.126.0/23 list=CN
 add address=103.78.228.0/22 list=CN
 add address=103.79.24.0/22 list=CN
 add address=103.79.200.0/22 list=CN
-add address=103.79.228.0/23 list=CN
+add address=103.79.229.0/24 list=CN
 add address=103.81.4.0/22 list=CN
 add address=103.81.48.0/22 list=CN
 add address=103.81.72.0/22 list=CN
@@ -3343,7 +3343,7 @@ add address=203.107.20.0/22 list=CN
 add address=203.107.26.0/23 list=CN
 add address=203.107.28.0/22 list=CN
 add address=203.107.32.0/19 list=CN
-add address=203.107.70.0/24 list=CN
+add address=203.107.70.0/23 list=CN
 add address=203.107.72.0/21 list=CN
 add address=203.107.80.0/21 list=CN
 add address=203.107.96.0/23 list=CN
