@@ -1025,7 +1025,7 @@ add address=103.78.126.0/23 list=CN
 add address=103.78.228.0/22 list=CN
 add address=103.79.24.0/22 list=CN
 add address=103.79.200.0/22 list=CN
-add address=103.79.229.0/24 list=CN
+add address=103.79.228.0/23 list=CN
 add address=103.81.4.0/22 list=CN
 add address=103.81.48.0/22 list=CN
 add address=103.81.72.0/22 list=CN
@@ -1229,9 +1229,10 @@ add address=103.198.124.0/22 list=CN
 add address=103.200.136.0/21 list=CN
 add address=103.200.144.0/21 list=CN
 add address=103.200.220.0/22 list=CN
-add address=103.200.224.0/24 list=CN
+add address=103.200.224.0/23 list=CN
 add address=103.200.228.0/24 list=CN
-add address=103.200.232.0/24 list=CN
+add address=103.200.232.0/23 list=CN
+add address=103.200.234.0/24 list=CN
 add address=103.201.192.0/24 list=CN
 add address=103.201.196.0/24 list=CN
 add address=103.201.200.0/24 list=CN
@@ -1392,6 +1393,7 @@ add address=103.240.124.0/22 list=CN
 add address=103.240.244.0/22 list=CN
 add address=103.241.95.0/24 list=CN
 add address=103.241.220.0/22 list=CN
+add address=103.242.128.0/24 list=CN
 add address=103.242.168.0/23 list=CN
 add address=103.242.172.0/22 list=CN
 add address=103.242.212.0/22 list=CN
@@ -1634,10 +1636,8 @@ add address=113.31.192.0/20 list=CN
 add address=113.44.0.0/16 list=CN
 add address=113.45.0.0/18 list=CN
 add address=113.45.64.0/19 list=CN
-add address=113.45.96.0/22 list=CN
-add address=113.45.102.0/23 list=CN
-add address=113.45.104.0/21 list=CN
-add address=113.45.112.0/22 list=CN
+add address=113.45.96.0/20 list=CN
+add address=113.45.112.0/21 list=CN
 add address=113.45.120.0/22 list=CN
 add address=113.45.128.0/17 list=CN
 add address=113.46.0.0/16 list=CN
@@ -1920,6 +1920,7 @@ add address=116.218.0.0/18 list=CN
 add address=116.218.64.0/19 list=CN
 add address=116.218.128.0/20 list=CN
 add address=116.218.144.0/21 list=CN
+add address=116.218.152.0/22 list=CN
 add address=116.224.0.0/12 list=CN
 add address=116.242.0.0/16 list=CN
 add address=116.246.0.0/15 list=CN
@@ -2757,6 +2758,7 @@ add address=156.107.160.0/23 list=CN
 add address=156.107.170.0/24 list=CN
 add address=156.107.179.0/24 list=CN
 add address=156.107.181.0/24 list=CN
+add address=156.224.128.0/19 list=CN
 add address=156.232.9.0/24 list=CN
 add address=156.232.10.0/23 list=CN
 add address=157.0.0.0/16 list=CN
@@ -2808,6 +2810,7 @@ add address=162.105.0.0/16 list=CN
 add address=163.0.0.0/16 list=CN
 add address=163.47.4.0/22 list=CN
 add address=163.52.28.0/23 list=CN
+add address=163.52.246.0/23 list=CN
 add address=163.53.44.0/23 list=CN
 add address=163.53.60.0/22 list=CN
 add address=163.53.88.0/21 list=CN
@@ -3041,8 +3044,7 @@ add address=202.51.32.0/20 list=CN
 add address=202.55.0.0/19 list=CN
 add address=202.57.192.0/23 list=CN
 add address=202.57.196.0/22 list=CN
-add address=202.57.200.0/23 list=CN
-add address=202.57.202.0/24 list=CN
+add address=202.57.200.0/22 list=CN
 add address=202.57.204.0/23 list=CN
 add address=202.59.213.0/24 list=CN
 add address=202.59.214.0/23 list=CN
