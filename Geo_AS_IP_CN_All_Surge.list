@@ -274,7 +274,8 @@ IP-CIDR,43.240.220.0/22,no-resolve
 IP-CIDR,43.241.16.0/22,no-resolve
 IP-CIDR,43.241.48.0/22,no-resolve
 IP-CIDR,43.241.76.0/22,no-resolve
-IP-CIDR,43.241.180.0/22,no-resolve
+IP-CIDR,43.241.168.0/21,no-resolve
+IP-CIDR,43.241.176.0/21,no-resolve
 IP-CIDR,43.241.208.0/20,no-resolve
 IP-CIDR,43.241.224.0/20,no-resolve
 IP-CIDR,43.241.240.0/22,no-resolve
@@ -797,6 +798,7 @@ IP-CIDR,101.254.32.0/19,no-resolve
 IP-CIDR,101.254.64.0/18,no-resolve
 IP-CIDR,101.254.128.0/17,no-resolve
 IP-CIDR,102.141.200.0/24,no-resolve
+IP-CIDR,102.220.89.0/24,no-resolve
 IP-CIDR,102.220.90.0/24,no-resolve
 IP-CIDR,103.1.8.0/22,no-resolve
 IP-CIDR,103.1.20.0/22,no-resolve
@@ -4065,6 +4067,7 @@ IP-CIDR6,2400:1160::/32,no-resolve
 IP-CIDR6,2400:3200::/32,no-resolve
 IP-CIDR6,2400:5280:f803::/48,no-resolve
 IP-CIDR6,2400:5a00::/32,no-resolve
+IP-CIDR6,2400:5a60:2::/48,no-resolve
 IP-CIDR6,2400:6000::/32,no-resolve
 IP-CIDR6,2400:6600::/32,no-resolve
 IP-CIDR6,2400:6e60:1301::/48,no-resolve
@@ -4240,7 +4243,6 @@ IP-CIDR6,2403:6740::/48,no-resolve
 IP-CIDR6,2403:6a00::/32,no-resolve
 IP-CIDR6,2403:7580::/44,no-resolve
 IP-CIDR6,2403:7580:10::/46,no-resolve
-IP-CIDR6,2403:8080:101::/48,no-resolve
 IP-CIDR6,2403:8c00::/32,no-resolve
 IP-CIDR6,2403:9b00:2400::/48,no-resolve
 IP-CIDR6,2403:9b00:6000::/48,no-resolve
@@ -4922,6 +4924,7 @@ IP-CIDR6,2408:8a00:e000::/35,no-resolve
 IP-CIDR6,2408:8a01::/36,no-resolve
 IP-CIDR6,2408:8a02:b110::/44,no-resolve
 IP-CIDR6,2408:8a02:b120::/44,no-resolve
+IP-CIDR6,2408:8a03:ef00::/40,no-resolve
 IP-CIDR6,2408:8a04:8000::/36,no-resolve
 IP-CIDR6,2408:8a04:e000::/40,no-resolve
 IP-CIDR6,2408:8a05:6000::/35,no-resolve
@@ -5027,7 +5030,16 @@ IP-CIDR6,240a:a040::/26,no-resolve
 IP-CIDR6,240a:a080::/25,no-resolve
 IP-CIDR6,240a:a100::/24,no-resolve
 IP-CIDR6,240a:a200::/23,no-resolve
-IP-CIDR6,240a:a400::/22,no-resolve
+IP-CIDR6,240a:a400::/24,no-resolve
+IP-CIDR6,240a:a500::/25,no-resolve
+IP-CIDR6,240a:a580::/26,no-resolve
+IP-CIDR6,240a:a5c0::/27,no-resolve
+IP-CIDR6,240a:a5e0::/28,no-resolve
+IP-CIDR6,240a:a5f0::/31,no-resolve
+IP-CIDR6,240a:a5f2::/32,no-resolve
+IP-CIDR6,240a:a5f4::/30,no-resolve
+IP-CIDR6,240a:a5f8::/29,no-resolve
+IP-CIDR6,240a:a600::/23,no-resolve
 IP-CIDR6,240a:a800::/31,no-resolve
 IP-CIDR6,240a:a804::/31,no-resolve
 IP-CIDR6,240a:a807::/32,no-resolve
@@ -5122,6 +5134,7 @@ IP-CIDR6,2a0f:1cc5:4700::/40,no-resolve
 IP-CIDR6,2a0f:6280:7400::/39,no-resolve
 IP-CIDR6,2a0f:9400:6110::/48,no-resolve
 IP-CIDR6,2a12:cb41:1200::/44,no-resolve
+IP-CIDR6,2a12:cb41:1300::/44,no-resolve
 IP-CIDR6,2a12:cb41:13f0::/44,no-resolve
 IP-CIDR6,2a13:1801:180::/43,no-resolve
 IP-CIDR6,2a13:a5c3:f000::/40,no-resolve
