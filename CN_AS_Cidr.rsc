@@ -3554,10 +3554,7 @@ add address=211.90.128.0/18 list=CN
 add address=211.90.192.0/20 list=CN
 add address=211.90.216.0/21 list=CN
 add address=211.90.224.0/19 list=CN
-add address=211.91.0.0/18 list=CN
-add address=211.91.64.0/19 list=CN
-add address=211.91.96.0/20 list=CN
-add address=211.91.120.0/21 list=CN
+add address=211.91.0.0/17 list=CN
 add address=211.91.128.0/18 list=CN
 add address=211.91.216.0/21 list=CN
 add address=211.91.224.0/19 list=CN
