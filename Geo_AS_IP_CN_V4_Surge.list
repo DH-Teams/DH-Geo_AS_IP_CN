@@ -3551,10 +3551,7 @@ IP-CIDR,211.90.128.0/18,no-resolve
 IP-CIDR,211.90.192.0/20,no-resolve
 IP-CIDR,211.90.216.0/21,no-resolve
 IP-CIDR,211.90.224.0/19,no-resolve
-IP-CIDR,211.91.0.0/18,no-resolve
-IP-CIDR,211.91.64.0/19,no-resolve
-IP-CIDR,211.91.96.0/20,no-resolve
-IP-CIDR,211.91.120.0/21,no-resolve
+IP-CIDR,211.91.0.0/17,no-resolve
 IP-CIDR,211.91.128.0/18,no-resolve
 IP-CIDR,211.91.216.0/21,no-resolve
 IP-CIDR,211.91.224.0/19,no-resolve

@@ -3551,10 +3551,7 @@ IP-CIDR,211.90.128.0/18,no-resolve
 IP-CIDR,211.90.192.0/20,no-resolve
 IP-CIDR,211.90.216.0/21,no-resolve
 IP-CIDR,211.90.224.0/19,no-resolve
-IP-CIDR,211.91.0.0/18,no-resolve
-IP-CIDR,211.91.64.0/19,no-resolve
-IP-CIDR,211.91.96.0/20,no-resolve
-IP-CIDR,211.91.120.0/21,no-resolve
+IP-CIDR,211.91.0.0/17,no-resolve
 IP-CIDR,211.91.128.0/18,no-resolve
 IP-CIDR,211.91.216.0/21,no-resolve
 IP-CIDR,211.91.224.0/19,no-resolve
@@ -4135,7 +4132,6 @@ IP-CIDR6,2400:9380:92b1::/48,no-resolve
 IP-CIDR6,2400:9380:92b2::/47,no-resolve
 IP-CIDR6,2400:9380:92b4::/46,no-resolve
 IP-CIDR6,2400:9580:300::/48,no-resolve
-IP-CIDR6,2400:95e0::/48,no-resolve
 IP-CIDR6,2400:9600:8800::/48,no-resolve
 IP-CIDR6,2400:9620::/32,no-resolve
 IP-CIDR6,2400:a860:1::/48,no-resolve
@@ -4934,6 +4930,7 @@ IP-CIDR6,2408:8a00:c000::/36,no-resolve
 IP-CIDR6,2408:8a00:d000::/37,no-resolve
 IP-CIDR6,2408:8a00:e000::/35,no-resolve
 IP-CIDR6,2408:8a01::/36,no-resolve
+IP-CIDR6,2408:8a01:a0ff::/48,no-resolve
 IP-CIDR6,2408:8a02:b110::/44,no-resolve
 IP-CIDR6,2408:8a02:b120::/44,no-resolve
 IP-CIDR6,2408:8a03:ef00::/40,no-resolve
@@ -5034,12 +5031,7 @@ IP-CIDR6,240a:a031::/32,no-resolve
 IP-CIDR6,240a:a032::/31,no-resolve
 IP-CIDR6,240a:a034::/30,no-resolve
 IP-CIDR6,240a:a038::/29,no-resolve
-IP-CIDR6,240a:a040::/27,no-resolve
-IP-CIDR6,240a:a060::/29,no-resolve
-IP-CIDR6,240a:a068::/30,no-resolve
-IP-CIDR6,240a:a06d::/32,no-resolve
-IP-CIDR6,240a:a06e::/31,no-resolve
-IP-CIDR6,240a:a070::/28,no-resolve
+IP-CIDR6,240a:a040::/26,no-resolve
 IP-CIDR6,240a:a080::/25,no-resolve
 IP-CIDR6,240a:a100::/24,no-resolve
 IP-CIDR6,240a:a200::/23,no-resolve
