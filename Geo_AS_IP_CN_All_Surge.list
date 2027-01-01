@@ -1566,7 +1566,7 @@ IP-CIDR,110.173.192.0/19,no-resolve
 IP-CIDR,110.176.0.0/12,no-resolve
 IP-CIDR,110.199.0.0/16,no-resolve
 IP-CIDR,110.203.0.0/23,no-resolve
-IP-CIDR,110.211.0.0/23,no-resolve
+IP-CIDR,110.211.0.0/22,no-resolve
 IP-CIDR,110.218.0.0/15,no-resolve
 IP-CIDR,110.228.0.0/14,no-resolve
 IP-CIDR,110.236.0.0/15,no-resolve
@@ -5049,7 +5049,15 @@ IP-CIDR6,240a:a038::/29,no-resolve
 IP-CIDR6,240a:a040::/26,no-resolve
 IP-CIDR6,240a:a080::/25,no-resolve
 IP-CIDR6,240a:a100::/24,no-resolve
-IP-CIDR6,240a:a200::/23,no-resolve
+IP-CIDR6,240a:a200::/24,no-resolve
+IP-CIDR6,240a:a300::/26,no-resolve
+IP-CIDR6,240a:a340::/31,no-resolve
+IP-CIDR6,240a:a342::/32,no-resolve
+IP-CIDR6,240a:a344::/30,no-resolve
+IP-CIDR6,240a:a348::/29,no-resolve
+IP-CIDR6,240a:a350::/28,no-resolve
+IP-CIDR6,240a:a360::/27,no-resolve
+IP-CIDR6,240a:a380::/25,no-resolve
 IP-CIDR6,240a:a400::/22,no-resolve
 IP-CIDR6,240a:a800::/31,no-resolve
 IP-CIDR6,240a:a804::/31,no-resolve
@@ -5131,7 +5139,7 @@ IP-CIDR6,2a14:7580:d42::/47,no-resolve
 IP-CIDR6,2a14:7581:a601::/48,no-resolve
 IP-CIDR6,2a14:7583:e936::/48,no-resolve
 IP-CIDR6,2a14:7583:e99e::/48,no-resolve
-IP-CIDR6,2a14:7583:efb2::/48,no-resolve
+IP-CIDR6,2a14:7583:efb2::/47,no-resolve
 IP-CIDR6,2c0f:f7a8:8011::/48,no-resolve
 IP-CIDR6,2c0f:f7a8:8050::/48,no-resolve
 IP-CIDR6,2c0f:f7a8:805f::/48,no-resolve
