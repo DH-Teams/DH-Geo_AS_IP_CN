@@ -1519,6 +1519,7 @@ add address=107.151.212.0/24 list=CN
 add address=107.190.229.0/24 list=CN
 add address=108.165.28.0/22 list=CN
 add address=109.244.0.0/16 list=CN
+add address=109.248.171.0/24 list=CN
 add address=110.6.0.0/15 list=CN
 add address=110.16.0.0/14 list=CN
 add address=110.40.0.0/24 list=CN
